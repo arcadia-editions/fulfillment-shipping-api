@@ -7,6 +7,10 @@
 
 AsyncAPI-first service repository for the Arcadia Editions fulfillment contracts.
 
+The latest release is [`release/service-all/v0.3.0`](https://github.com/arcadia-editions/fulfillment-shipping-api/tree/release/service-all/v0.3.0); the microservice was built from [`release/service-all/v0.2.0`](https://github.com/arcadia-editions/fulfillment-shipping-api/tree/release/service-all/v0.2.0).
+
+The use cases and event models of its domain are in [fulfillment-domain](https://github.com/arcadia-editions/fulfillment-domain).
+
 ## Contents
 
 - [SUMMARY.md](./SUMMARY.md): bounded context description, scope, and main domain elements
